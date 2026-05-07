@@ -1,0 +1,10 @@
+# Permissive development environment — unrestricted networking so web_search
+# and web_fetch can actually reach the internet. Reusable across all our demos
+# unless we deliberately want to test restricted networking.
+
+name: dev
+description: Permissive development environment — unrestricted networking.
+config:
+  type: cloud
+  networking:
+    type: unrestricted

@@ -1,0 +1,13 @@
+# Minimal first agent — used to verify the full session/event loop works
+# end-to-end before adding memory stores into the picture.
+
+name: hello-world
+description: Minimal first agent — used to verify the full session/event loop works.
+model: claude-sonnet-4-6
+system: |
+  You are a friendly, curious agent. When asked about your capabilities,
+  describe what tools you have access to. When asked questions, answer
+  directly and concisely. Use tools when they would actually help — don't
+  reach for them just for show.
+tools:
+  - type: agent_toolset_20260401

@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Local artifacts containing real session IDs / prompts from this account
+scripts/sessions.log
+
+# Private writing files (the post and working notes are not part of the demo code)
+post-draft.md
+post-notes.md
+
+# Other projects nested in this directory that should NOT be in this repo
+newsletter/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~

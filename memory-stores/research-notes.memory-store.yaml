@@ -1,0 +1,9 @@
+# Persistent research notebook for the research-assistant demo.
+#
+# IMPORTANT: the `description` field is injected into the agent's system prompt
+# when this store is mounted into a session. Write it for the model, not humans.
+
+name: research-notes
+# NOTE: description must be single-line — the API rejects control characters
+# including newlines. Inconsistent with system prompts (which allow multiline).
+description: A persistent research notebook for findings, summaries, sources, and notes from past research sessions. Files persist across sessions — anything written here will be available next time.
