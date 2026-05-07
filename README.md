@@ -1,6 +1,6 @@
 # Persistent Memory for Claude Agents — Companion Code
 
-Companion repository for the blog post [*Persistent Memory for Claude Agents: What I Found After Three Days of Building*](https://YOUR-BLOG-URL-HERE).
+Companion repository for the blog post [*Persistent Memory for Claude Agents: What I Found After Three Days of Building*](https://www.anothercodingblog.com/p/persistent-memory-for-claude-agents).
 
 A small end-to-end demo of [Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview) with persistent memory stores: a research-assistant agent that writes notes in one session, recalls them in another, and (in a third session) accidentally destroys them — at which point the platform's immutable versioning lets us recover the file byte-for-byte.
 
